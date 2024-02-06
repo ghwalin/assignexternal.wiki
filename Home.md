@@ -1,5 +1,8 @@
 # External Assignment module for Moodle
-# Documentation 
+## Documentation 
 
-## Table of contents
-  - [[GitHub Classroom as external system|GitHub Classroom]]
+  - [Overview](../../blob/main/README.md)
+  - [[Settings|Settings]]
+
+## Usage example(s)
+  - [[Python & GitHub Classroom|GitHub Classroom]]
