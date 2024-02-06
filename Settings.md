@@ -17,21 +17,24 @@ If this option is set, the link will always be shown on the course page and the 
 If this option is **not** set, the link will only show once the *Allow submissions from* time is reached.
 
 ### Description
-The description of the assignment.
+The description of this assignment.
 
-### Always show link
+### Always show description
 If this option is set, the description will always be shown on the course page and the page for this activity.
 If this option is **not** set, the description will only show once the *Allow submissions from* time is reached.
 
 ## Availability
 ### Allow submission from
+Controls the display of the link and description if "always show link" or "always show description" is disabled.
 
 ### Due date
+If the external system calls the webservice to update a grade after this date, it will be marked as **late**.
 
 ### Cut-off date
+If the external system calls the webservice to update a grade after this date, it will be ignored and the grade/feedback stays unchanged.
 
 ## Grade
-The total grade for a students is the sum of the external grade and the manual grade.
+The _total grade_ for a students is the sum of the external grade and the manual grade.
 
 ### External grade max.
 The maximum points for the grade from the external system. If the external system sends a different maximum grade to the webservice, the grade will be scaled to this setting.
