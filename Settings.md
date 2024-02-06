@@ -44,6 +44,7 @@ The maximum points for the grade from the external system. If the external syste
 - The external system calls the web service to update a student's grade with
   - grade: 15
   - max: 20
+
 The student's grade in Moodle will be `15/20*100=75`. This avoids conflicts between the grading in the external system and Moodle.
 
 ### Manual grade max.
