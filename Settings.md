@@ -1,0 +1,50 @@
+# Settings
+This page explains the settings for the external assignment activity.
+
+## General
+### Assignment name
+This is the name for the assignment in Moodle, i.e. "Python exercise 01".
+
+### External assignment
+The name of the assignment in the external system, i.e. "python-ex-01".
+The webservice will use this name to search the activity in Moodle.
+
+### Assignment link
+The link for your students to the assignment in the external system.
+
+### Always show link
+If this option is set, the link will always be shown on the course page and the page for this activity.
+If this option is **not** set, the link will only show once the *Allow submissions from* time is reached.
+
+### Description
+The description of the assignment.
+
+### Always show link
+If this option is set, the description will always be shown on the course page and the page for this activity.
+If this option is **not** set, the description will only show once the *Allow submissions from* time is reached.
+
+## Availability
+### Allow submission from
+
+### Due date
+
+### Cut-off date
+
+## Grade
+The total grade for a students is the sum of the external grade and the manual grade.
+
+### External grade max.
+The maximum points for the grade from the external system. If the external system sends a different maximum grade to the webservice, the grade will be scaled to this setting.
+
+#### Example
+- The setting for "external grade max." in the Moodle activity is set to 100.
+- The external system calls the webservice to update a student's grade with
+  - grade: 15
+  - max: 20
+The student's grade in Moodle will be `15/20*100=75`. This avoids conflicts between the grading in the external system and Moodle.
+
+### Manual grade max.
+The maximum points for the manual grading.
+
+### Percentage to pass
+A student must reach or exceed this percentage of the total grade to pass the assignment. Only useful if the automatic completion is selected.
